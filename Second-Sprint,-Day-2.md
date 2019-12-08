@@ -1,31 +1,19 @@
-Retro at 4pm, all present:
+Blog Post - written by Matt, covering Friday 6 December 2019
 
-- Faduma: user can delete their own posts
-get an alert if they try to delete another users posts
+It's the end of the first week, and here's our update as to where we are with DashBook. 
 
-blocked on: how to incorporate the ten mins ago thing (but aware of how to unblock)
+Firstly, Faduma and Andy took on the challenge of allowing our users to delete or update their posts after they've been made. Although this hasn't been pushed to the master branch yet, the functionality is there. Our users also get an alert if they try and delete someone else's posts. This was achieved with a lot of trial and error, and a fair amount of Googling. Tests need to be written to show this is working in all cases, and that's an update for next week. 
 
-Andy: users can update their own posts
+Amy and myself sorted out allowing our users to insert line breaks in their posts. It turned out to be two simple changes - firstly changing the posts text field to a text area, and then discovering and implementing 'simple format' - many thanks to Emma for helping us work out where to do that!
 
-How? Lots of googling and trial and error, also using Rails docs (amending example of blog functionality)
-Had to write new routes
-Aware they need to test this, also have failing tests from before due to changes that need to be fixed
+With help from Andy, Amy then added a navigation bar to all our pages. This currently allows the user to sign up, log in, or sign out from any page. We plan to make this navigation bar responsive to the current state of the user - for example, once you're logged in, only the sign out link will be shown. We also want to add a Home Page link, a Posts link, and an icon. 
 
-Matt & Amy: sorted out including line breaks (simple format). changed from text field to text area. used simple format to sort out functionality of line break. Got help from Emma to recognise where this needed to go!
+I also took some time to work through the Rubocop results and clear up our code. There were over 200 offences detected at the start, and with some careful editing I reduced that to 11. This included altering the parameters that Rubocop worked with - Rails produced a lot of code for us with some long lines, so it didn't seem right for Rubocop to be detecting them. 
 
-PM: Matt worked on rubocop fixing, via google
-Amy opened a new branch for styling using bootstrapper
-added a nav bar and altered the position of it - Andy then helped it to be on every page!
-
-Expectation: new tasks may show up over the weekend
-if not, we'll ask Michael on Monday
-
-Goals: 
-- more consistent styling and group decisions about colours, logo placement and how the nav links work
-- finish the last of the initial goals
-
-BEST THING OF THE WEEK:
+We ended the Retro by talking about the best parts of the week:
 Andy: Teamwork and collaboration
 Faduma: learning Rails (also teamwork!)
 Amy: learning Rails, ticking off Bootstrapper, Heroku and Travis (and teamwork!)
 Matt: Heroku (and teamwork!)
+
+Overall, the mood was very positive going into the weekend. We're expecting to see some additional challenges on Monday, and we're looking forward to them. 
