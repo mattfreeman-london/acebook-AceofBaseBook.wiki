@@ -1,0 +1,5 @@
+- Worked as a 3 today
+- Finished editing post in 10 mins feature
+- Received our new user story
+- Discussed how we are going to approach this in the retro
+- Pairing as a 3/mobbing
