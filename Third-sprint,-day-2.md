@@ -18,12 +18,9 @@ We spoke to our coach who suggested spending some time diagramming out the app a
 
 Sadly we lost one of our group members at the start of the week, and this meant we had to decide how we were going to approach working as a 3. We agreed we would prefer to work all together rather than as one pair and one individual. After a day working like this, we noticed a couple of things. In a way it was more challenging to work in a 3. Here is what Matt had to say about this:
 
-```
-I’m a kinaesthetic learner, which means I learn by doing much more than I do by watching. This also means that sometimes, when I’m watching a pair partner code, I can start to switch off as my brain doesn’t associate watching with real activity. I’m learning to get better at noticing this and finding ways to avoid letting myself duck out of being part of the group.
-
+"I’m a kinaesthetic learner, which means I learn by doing much more than I do by watching. This also means that sometimes, when I’m watching a pair partner code, I can start to switch off as my brain doesn’t associate watching with real activity. I’m learning to get better at noticing this and finding ways to avoid letting myself duck out of being part of the group.
 This afternoon I noticed it happening when we hadn’t taken a break for a while, and when the chance to do something (in this case play a small browser game about a dinosaur) came up I jumped at it. My energy levels went back up, and I found myself waking up again. It only took a few minutes of playing the game to bring me back on board, and I found I could also still listen to the discussion whilst playing.
-I’m aware I’ll need to communicate this with pair partners in the future, and ask for breaks if I need them. It’s good to know how I can break out of that tired-brain pattern and get back to a place where I can contribute again.
-```
+I’m aware I’ll need to communicate this with pair partners in the future, and ask for breaks if I need them. It’s good to know how I can break out of that tired-brain pattern and get back to a place where I can contribute again."
 
 We remarked that we need to be better at remembering to take breaks as we have been forgetting this over the past week!
 
