@@ -1,0 +1,3 @@
+-worked on styling(bootstrap)
+-Heroku deployment working for a while
+-User walls story continued
